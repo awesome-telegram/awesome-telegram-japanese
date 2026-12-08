@@ -22,3 +22,4 @@
 ## Telegram ボット
 
 EOF
+- [IMBA Wallet Bot](https://t.me/imbawallet_bot) — マルチチェーン暗号資産ウォレット（USDT TRC-20/TON・TON・BTC）、バーチャルVisa/Mastercard（Apple Pay・Google Pay・3-D Secure対応）、150カ国以上eSIM、20,000+ギフトカード（[imbawallet.com](https://imbawallet.com/)）。
